@@ -10,3 +10,9 @@ Welcome to the Web_Mobile_ICP1 wiki!
 ### Created index.html in src folder
 ![21](https://raw.githubusercontent.com/ykzfd/Web_Mobile_ICP1/main/Documentation/Screenshot%20(21).png)
 
+
+### Synced src,documentation folders to repo in git hub by pushing the changes
+![24](https://raw.githubusercontent.com/ykzfd/Web_Mobile_ICP1/main/Documentation/Screenshot%20(24).png)
+
+![25](https://raw.githubusercontent.com/ykzfd/Web_Mobile_ICP1/main/Documentation/Screenshot%20(25).png)
+
